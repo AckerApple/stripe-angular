@@ -9,8 +9,9 @@ const STRIPE_HOSTS = {
 const STRIPE_ENDPOINTS = {
   'PI': '/payments',
   'PY': '/payments',
-  'CUS': '/customers',
-  'EVT': '/events'
+  'CUS': '/customers', // cus_
+  'EVT': '/events',  // evt_
+  'FCA': '/financial-connections/accounts'
 };
 
 export const dataTools = tag(() => {
